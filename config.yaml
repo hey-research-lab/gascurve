@@ -135,7 +135,7 @@ networks:
     display_name: Robinhood Chain
     chain_id: 4663
     rpc_url: https://rpc.mainnet.chain.robinhood.com
-    explorer_url: https://robinhoodchain.blockscout.com
+    explorer_url: https://robin.etherscan.io
     calls_per_second: 4
     enabled: true
   - name: robinhood-testnet
